@@ -70700,16 +70700,16 @@ function dee() {
                 }),
                 X.jsx(t4, {
                   "data-loc": "client/src/pages/Home.tsx:49",
-                  onClick: () => (window.location.href = a4()),
+                  disabled: !0,
                   className:
                     "bg-gradient-to-r from-pink-500 to-pink-600 hover:from-pink-600 hover:to-pink-700 text-white px-8 py-6 text-lg border border-pink-500/50 font-semibold",
                   style: { boxShadow: "0 0 20px rgba(236, 72, 153, 0.6)" },
-                  children: "Start Chatting",
+                  children: "Chat unavailable in preview",
                 }),
                 X.jsx("p", {
                   "data-loc": "client/src/pages/Home.tsx:59",
                   className: "text-cyan-500/40 text-xs mt-8",
-                  children: "Sign in to begin your conversation",
+                  children: "The chat backend is not included in this preview.",
                 }),
               ],
             }),
@@ -70771,12 +70771,7 @@ function mee() {
   });
 }
 const eh = new uO(),
-  wA = (e) => {
-    !(e instanceof Pl) ||
-      typeof window > "u" ||
-      !(e.message === VN) ||
-      (window.location.href = a4());
-  };
+  wA = () => {};
 eh.getQueryCache().subscribe((e) => {
   if (e.type === "updated" && e.action.type === "error") {
     const t = e.query.state.error;
