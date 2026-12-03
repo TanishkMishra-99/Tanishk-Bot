@@ -24074,7 +24074,7 @@ const AM = (e, t) =>
     hook: SM,
     searchHook: _M,
     parser: cM,
-    base: "",
+    base: "/Tanishk-Bot",
     ssrPath: void 0,
     ssrSearch: void 0,
     ssrContext: void 0,
