@@ -22,6 +22,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Adapt the app router for the repository path
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const file = "assets/index-5D73PlTF.js";
+          const source = fs.readFileSync(file, "utf8");
+          const marker = "E5=()=>location.pathname";
+          const replacement = "E5=()=>location.pathname.replace(/^\\/Tanishk-Bot/, '') || '/'";
+          if (!source.includes(marker)) {
+            throw new Error("Could not find the compiled router path hook");
+          }
+          fs.writeFileSync(file, source.replace(marker, replacement));
+          NODE
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

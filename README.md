@@ -12,3 +12,4 @@ The bundle references the site's runtime endpoint `/api/trpc`; any private serve
 
 The static build is published at https://tanishkmishra-99.github.io/Tanishk-Bot/.
 The client bundle still expects the original `/api/trpc` backend, which is not part of this archive, so backend-dependent features are unavailable in this preview.
+The Pages workflow adjusts the compiled router to account for the repository's URL prefix.
